@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "510174434318",
+    "project_id": "registeration-app-f8224",
+    "storage_bucket": "registeration-app-f8224.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:510174434318:android:07b062e88b1d595aee985f",
+        "android_client_info": {
+          "package_name": "com.example.regiseration_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCYlM_JmRSbbSynTnMmQz9MAXmvAvaLU6c"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
